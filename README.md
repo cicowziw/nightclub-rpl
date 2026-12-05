@@ -1,3 +1,3 @@
-# NightClub Management System — Tugas UAS Rekayasa Perangkat Lunak
+# NightClub Management System (Tugas UAS Rekayasa Perangkat Lunak)
 
 https://online-label-xml-rear.trycloudflare.com
