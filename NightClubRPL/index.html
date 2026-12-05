@@ -1,0 +1,60 @@
+<!-- deklarasi dokumen standar HTML5 -->
+<!DOCTYPE html>
+<!-- buka halaman html bahasa indonesia -->
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <!-- biar tampilan pas di layar hp maupun laptop -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NightClub Management System</title>
+    <!-- sambungin ke file style.css terpisah -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<!-- judul utama halaman -->
+<h1>NightClub Management System</h1>
+
+<!-- subjudul keterangan aplikasi -->
+<p>Sistem Manajemen Tiket & Event</p>
+
+<!-- form input buat nambah data tiket baru ke rute /add -->
+<form method="POST" action="/add">
+    <!-- kotak ketik nama pengunjung -->
+    <input type="text" name="customerName" placeholder="Nama Pengunjung..." required>
+    <!-- pilihan dropdown nama event -->
+    <select name="eventName">
+        <option value="Friday Night Party">Friday Night Party</option>
+        <option value="Saturday Live Music Night">Saturday Live Music Night</option>
+    </select>
+    <!-- pilihan dropdown tipe tiket -->
+    <select name="ticketType">
+        <option value="Regular">Regular (Rp 500.000)</option>
+        <option value="VIP">VIP (Rp 1.000.000)</option>
+    </select>
+    <!-- tombol simpan pesanan -->
+    <button type="submit">+ Pesan Tiket</button>
+</form>
+
+<!-- jarak satu baris kosong -->
+<br>
+
+<!-- tabel buat nampilin daftar tiket dari database -->
+<table border="1" cellpadding="8" cellspacing="0">
+    <!-- bagian kepala judul kolom tabel -->
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Pengunjung</th>
+        <th>Event</th>
+        <th>Tipe</th>
+        <th>Harga</th>
+        <th>Aksi (CRUD)</th>
+    </tr>
+    </thead>
+    <!-- bagian isi tabel yang otomatis diisi oleh NightClubWebApp.java -->
+    <tbody>
+    {{DATA_TIKET}}
+    </tbody>
+</table>
+</body>
+</html>
